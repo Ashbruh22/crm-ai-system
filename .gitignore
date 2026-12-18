@@ -23,6 +23,9 @@ downloads/
 eggs/
 .eggs/
 lib/
+# The Python template's lib/ above also matched the dashboard's source folder,
+# so frontend/src/lib never reached git and Git-triggered Vercel builds failed.
+!frontend/src/lib/
 lib64/
 parts/
 sdist/
